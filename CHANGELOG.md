@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.8.6](https://github.com/niart120/5genSearch-web/compare/v1.8.5...v1.8.6) (2026-12-07)
+
+
+### Miscellaneous Chores
+
+* **deps:** pnpmを11.29.0に更新 ([8484a2c](https://github.com/niart120/5genSearch-web/commit/8484a2c44db62b07e144556e056da84f648b64ed))
+* **deps:** pnpmを11.29.0に更新 ([90ab733](https://github.com/niart120/5genSearch-web/commit/90ab73392813e795235587a9137015b6cd410590))
+
 ## [1.8.5](https://github.com/niart120/5genSearch-web/compare/v1.8.4...v1.8.5) (2026-11-23)
 
 
