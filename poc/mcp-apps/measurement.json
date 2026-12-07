@@ -1,0 +1,110 @@
+{
+  "dateJst": "2026-12-07",
+  "chrome": "159",
+  "webgpu": "enabled",
+  "panelSha256": "1f153f6d2c05abd624eb34845a324313e50e39c2be1761057f4914198a8478b4",
+  "tab": {
+    "host": "tab",
+    "stages": {
+      "adapter": {
+        "vendor": "nvidia",
+        "architecture": "blackwell",
+        "description": "",
+        "isFallbackAdapter": false
+      },
+      "wgsl": {
+        "readback": 42
+      },
+      "workerWasm": {
+        "health": "ready",
+        "loadMs": 16.899999976158142
+      },
+      "batch": {
+        "processed": 4,
+        "total": 4,
+        "startToDoneMs": 100,
+        "loopMs": 44.39999997615814,
+        "rows": [
+          {
+            "lcgSeed": "CCF32915A0C0A504",
+            "mtSeed": "6F4EBA05",
+            "datetime": {
+              "year": 2010,
+              "month": 9,
+              "day": 18,
+              "hour": 12,
+              "minute": 0,
+              "second": 1
+            },
+            "condition": {
+              "timer0": 3193,
+              "vcount": 96,
+              "key_mask": 0
+            }
+          }
+        ]
+      },
+      "display": "matched"
+    },
+    "outcome": "done"
+  },
+  "basic-host": {
+    "host": {
+      "name": "MCP Apps Host",
+      "version": "1.0.0"
+    },
+    "stages": {
+      "adapter": {
+        "vendor": "nvidia",
+        "architecture": "blackwell",
+        "description": "",
+        "isFallbackAdapter": false
+      },
+      "wgsl": {
+        "readback": 42
+      },
+      "workerWasm": {
+        "health": "ready",
+        "loadMs": 16.09999990463257
+      },
+      "batch": {
+        "processed": 4,
+        "total": 4,
+        "startToDoneMs": 123,
+        "loopMs": 50.10000002384186,
+        "rows": [
+          {
+            "lcgSeed": "CCF32915A0C0A504",
+            "mtSeed": "6F4EBA05",
+            "datetime": {
+              "year": 2010,
+              "month": 9,
+              "day": 18,
+              "hour": 12,
+              "minute": 0,
+              "second": 1
+            },
+            "condition": {
+              "timer0": 3193,
+              "vcount": 96,
+              "key_mask": 0
+            }
+          }
+        ]
+      },
+      "display": "matched",
+      "context": "acknowledged"
+    },
+    "outcome": "done",
+    "hostContext": {
+      "count": 1,
+      "rows": [
+        {
+          "lcgSeed": "CCF32915A0C0A504",
+          "mtSeed": "6F4EBA05"
+        }
+      ]
+    }
+  },
+  "controlRowsMatch": true
+}

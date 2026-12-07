@@ -1,0 +1,61 @@
+{
+  "dateJst": "2026-12-08",
+  "surface": "ChatGPT Web (Codex in-app browser, Windows)",
+  "host": {
+    "name": "chatgpt",
+    "version": "unknown"
+  },
+  "stages": {
+    "adapter": {
+      "vendor": "nvidia",
+      "architecture": "blackwell",
+      "description": "",
+      "isFallbackAdapter": false
+    },
+    "wgsl": {
+      "readback": 42
+    },
+    "workerWasm": {
+      "health": "ready",
+      "loadMs": 28.800000071525574
+    },
+    "batch": {
+      "processed": 4,
+      "total": 4,
+      "startToDoneMs": 193.29999995231628,
+      "loopMs": 130.19999992847443,
+      "rows": [
+        {
+          "lcgSeed": "CCF32915A0C0A504",
+          "mtSeed": "6F4EBA05",
+          "datetime": {
+            "year": 2010,
+            "month": 9,
+            "day": 18,
+            "hour": 12,
+            "minute": 0,
+            "second": 1
+          },
+          "condition": {
+            "timer0": 3193,
+            "vcount": 96,
+            "key_mask": 0
+          }
+        }
+      ]
+    },
+    "display": "matched",
+    "context": "acknowledged"
+  },
+  "outcome": "done",
+  "contextAttachmentVisible": true,
+  "nextTurn": {
+    "question": "直前の探索の一致件数と、先頭行の LCG seed と MT seed を16進数で答えてください。追加のツール呼び出しや再探索はせず、届いた探索結果を使ってください。",
+    "answer": {
+      "count": 1,
+      "lcgSeed": "0xCCF32915A0C0A504",
+      "mtSeed": "0x6F4EBA05"
+    },
+    "additionalToolCallVisible": false
+  }
+}
